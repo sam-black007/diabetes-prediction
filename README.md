@@ -343,7 +343,7 @@ Copyright (c) 2026 Sam Joseph Thimothy · Copyright (c) 2026 Thavina A
 
 ## 📚 Citation
 
-If this project helps your work, please star the repo and cite:
+If this project helps your work, please cite:
 
 ```bibtex
 @software{diabetes_risk_intelligence,
