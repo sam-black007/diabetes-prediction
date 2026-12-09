@@ -260,8 +260,8 @@ never commit real API keys, `.env` files, or patient data.
       <sub>Designed and built Diabetes Risk Intelligence end-to-end — the calibrated ML ensemble screening engine, Next.js clinical frontend, FastAPI backend, lab-report OCR, connected-device telemetry, and the Vercel + Render + Docker deployment.</sub>
     </td>
     <td align="center" width="50%">
-      <span style="font-size:64px">👩‍🔬</span><br/>
-      <b>Thavina A</b><br/>
+      <img src="https://github.com/Thavina22.png" width="96" height="96" alt="Thavina A"/><br/>
+      <b><a href="https://github.com/Thavina22">Thavina A</a></b><br/>
       <sub><b>Contributor</b></sub><br/>
       <sub>Hardened the screening API — failure logging and exception handling in the screening route, model-artifact resolution refactor, and frontend API routing configuration.</sub>
     </td>
