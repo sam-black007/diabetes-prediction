@@ -249,6 +249,25 @@ diabetes-prediction/
 Issues and PRs welcome. Please run the relevant test suite above before opening a PR, and
 never commit real API keys, `.env` files, or patient data.
 
+## 👥 Contributors
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github.com/sam-black007.png" width="96" height="96" alt="Sam Joseph Thimothy"/><br/>
+      <b><a href="https://github.com/sam-black007">Sam Joseph Thimothy</a></b><br/>
+      <sub><b>Creator & Lead Maintainer</b></sub><br/>
+      <sub>Designed and built Diabetes Risk Intelligence end-to-end — the calibrated ML ensemble screening engine, Next.js clinical frontend, FastAPI backend, lab-report OCR, connected-device telemetry, and the Vercel + Render + Docker deployment.</sub>
+    </td>
+    <td align="center" width="50%">
+      <span style="font-size:64px">👩‍🔬</span><br/>
+      <b>Thavina A</b><br/>
+      <sub><b>Contributor</b></sub><br/>
+      <sub>Hardened the screening API — failure logging and exception handling in the screening route, model-artifact resolution refactor, and frontend API routing configuration.</sub>
+    </td>
+  </tr>
+</table>
+
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
