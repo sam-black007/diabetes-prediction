@@ -21,6 +21,18 @@ research app kept in-repo for reproducibility.
 [API docs](https://diabetes-prediction-api-9hx8.onrender.com/docs) *(Render free tier — may take ~1 min to wake)*
 · [Full documentation](docs/documentation.md)
 
+<table align="center">
+<tr>
+<td align="center"><b>0.825</b><br/><sub>AUC-ROC</sub></td>
+<td align="center"><b>0.727</b><br/><sub>F1 score</sub></td>
+<td align="center"><b>88.9%</b><br/><sub>Recall (screening)</sub></td>
+<td align="center"><b>768</b><br/><sub>records · 8 features</sub></td>
+<td align="center"><b>0.26</b><br/><sub>risk threshold</sub></td>
+</tr>
+</table>
+
+**📑 Contents** — [What it does](#-what-it-does) · [Screenshots](#-screenshots) · [Architecture](#-architecture) · [Machine learning](#-machine-learning) · [Quick start](#-quick-start) · [Configuration](#-configuration) · [API reference](#-api-reference) · [Testing](#-testing) · [Deployment](#-deployment) · [Project structure](#-project-structure) · [Contributing](#-contributing) · [Contributors](#-contributors) · [Bundle](#-whats-in-the-bundle) · [Future features](#-future-features-planned--not-yet-shipped) · [License](#-license) · [Citation](#-citation)
+
 ---
 
 ## ✨ What it does
@@ -122,6 +134,10 @@ Validation metrics recorded in `api/python/artifacts/ensemble_meta.json` (PIMA d
   at-risk case costs more than a false alarm that a clinician can dismiss.
 - **Retrain:** `python scripts/train_ensemble.py` (regenerates the artifacts in
   `api/python/artifacts/`); research pipeline lives in `src/01_*.py … 04_*.py`.
+
+![Feature correlation heatmap](docs/assets/correlation-heatmap.svg)
+
+*Feature correlations computed from the repo's own dataset (768 records): the strongest relationships are Pregnancies↔Age (0.54), Skin↔BMI (0.54) and Glucose↔Insulin (0.42) — a reminder that several signals cluster together, which is why the ensemble + calibration step matters.*
 
 ---
 
@@ -307,9 +323,23 @@ Honest roadmap; **none of the below is implemented today** unless noted as exist
 
 Want to build one of these? Open a [Discussion](https://github.com/sam-black007/diabetes-prediction/discussions) or a PR — contributions welcome (see above).
 
+## ❓ FAQ
+
+**Is this a diagnosis?** No — it's a screening/education aid. Scores indicate statistical risk patterns from 8 routine features and must be interpreted by a qualified clinician.
+
+**Can I run it completely free?** Yes — self-host locally (or the all-in-one Docker image) with your own keys; see [docs/free-providers guidance in Configuration](#-configuration) and the deployment options below. The live demo uses free tiers.
+
+**Which app should I run?** The modern Next.js + FastAPI app (Quick start Option A/B). `app.py` is the legacy Streamlit research app, kept for reproducibility.
+
+**Is my health data safe?** Never commit `.env` files, API keys, or patient data. Issues and PRs must use synthetic/example values only — see the issue templates in `.github/ISSUE_TEMPLATE/`.
+
+**Why is recall prioritized over precision?** For screening, missing an at-risk person costs more than a false alarm a clinician can dismiss — hence threshold 0.26 (recall 88.9%).
+
 ## 📄 License
 
 Released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Sam Joseph Thimothy · Copyright (c) 2026 Thavina A
 
 ## 📚 Citation
 

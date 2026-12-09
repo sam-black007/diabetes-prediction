@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540">
+<rect width="100%" height="100%" fill="#0b1220"/>
+<text x="460" y="44" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI,Arial" font-size="24" font-weight="bold">Feature correlations (Pearson r)</text>
+<text x="460" y="72" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI,Arial" font-size="14">All 768 records (train+test), standardized PIMA features · stronger colour = stronger relationship</text>
+<text x="202" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Pregnancies</text>
+<text x="266" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Glucose</text>
+<text x="330" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">BP</text>
+<text x="394" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Skin</text>
+<text x="458" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Insulin</text>
+<text x="522" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">BMI</text>
+<text x="586" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Pedigree</text>
+<text x="650" y="108" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Age</text>
+<text x="158" y="157" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Pregnancies</text>
+<rect x="170" y="120" width="61" height="61" rx="6" fill="#e7794a"/>
+<text x="202" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="234" y="120" width="61" height="61" rx="6" fill="#3e363c"/>
+<text x="266" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<rect x="298" y="120" width="61" height="61" rx="6" fill="#4e3c3d"/>
+<text x="330" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.21</text>
+<rect x="362" y="120" width="61" height="61" rx="6" fill="#35323b"/>
+<text x="394" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.08</text>
+<rect x="426" y="120" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="458" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<rect x="490" y="120" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="522" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.02</text>
+<rect x="554" y="120" width="61" height="61" rx="6" fill="#262e40"/>
+<text x="586" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">-0.03</text>
+<rect x="618" y="120" width="61" height="61" rx="6" fill="#8f5642"/>
+<text x="650" y="157" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.54</text>
+<text x="158" y="221" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Glucose</text>
+<rect x="170" y="184" width="61" height="61" rx="6" fill="#3e363c"/>
+<text x="202" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<rect x="234" y="184" width="61" height="61" rx="6" fill="#e87a4a"/>
+<text x="266" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="298" y="184" width="61" height="61" rx="6" fill="#503d3d"/>
+<text x="330" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.22</text>
+<rect x="362" y="184" width="61" height="61" rx="6" fill="#4b3b3d"/>
+<text x="394" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.19</text>
+<rect x="426" y="184" width="61" height="61" rx="6" fill="#774c40"/>
+<text x="458" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.42</text>
+<rect x="490" y="184" width="61" height="61" rx="6" fill="#523e3d"/>
+<text x="522" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.23</text>
+<rect x="554" y="184" width="61" height="61" rx="6" fill="#40363c"/>
+<text x="586" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.14</text>
+<rect x="618" y="184" width="61" height="61" rx="6" fill="#59403e"/>
+<text x="650" y="221" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.27</text>
+<text x="158" y="285" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">BP</text>
+<rect x="170" y="248" width="61" height="61" rx="6" fill="#4e3c3d"/>
+<text x="202" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.21</text>
+<rect x="234" y="248" width="61" height="61" rx="6" fill="#503d3d"/>
+<text x="266" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.22</text>
+<rect x="298" y="248" width="61" height="61" rx="6" fill="#e7794a"/>
+<text x="330" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="362" y="248" width="61" height="61" rx="6" fill="#4b3a3d"/>
+<text x="394" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.19</text>
+<rect x="426" y="248" width="61" height="61" rx="6" fill="#2e2f3a"/>
+<text x="458" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.05</text>
+<rect x="490" y="248" width="61" height="61" rx="6" fill="#5c413e"/>
+<text x="522" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.28</text>
+<rect x="554" y="248" width="61" height="61" rx="6" fill="#262c3a"/>
+<text x="586" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">-0.00</text>
+<rect x="618" y="248" width="61" height="61" rx="6" fill="#65453f"/>
+<text x="650" y="285" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.32</text>
+<text x="158" y="349" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Skin</text>
+<rect x="170" y="312" width="61" height="61" rx="6" fill="#35323b"/>
+<text x="202" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.08</text>
+<rect x="234" y="312" width="61" height="61" rx="6" fill="#4b3b3d"/>
+<text x="266" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.19</text>
+<rect x="298" y="312" width="61" height="61" rx="6" fill="#4b3a3d"/>
+<text x="330" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.19</text>
+<rect x="362" y="312" width="61" height="61" rx="6" fill="#e7794a"/>
+<text x="394" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="426" y="312" width="61" height="61" rx="6" fill="#44383c"/>
+<text x="458" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.16</text>
+<rect x="490" y="312" width="61" height="61" rx="6" fill="#8f5642"/>
+<text x="522" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.54</text>
+<rect x="554" y="312" width="61" height="61" rx="6" fill="#39333b"/>
+<text x="586" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.10</text>
+<rect x="618" y="312" width="61" height="61" rx="6" fill="#3e353c"/>
+<text x="650" y="349" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<text x="158" y="413" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Insulin</text>
+<rect x="170" y="376" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="202" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<rect x="234" y="376" width="61" height="61" rx="6" fill="#774c40"/>
+<text x="266" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.42</text>
+<rect x="298" y="376" width="61" height="61" rx="6" fill="#2e2f3a"/>
+<text x="330" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.05</text>
+<rect x="362" y="376" width="61" height="61" rx="6" fill="#44383c"/>
+<text x="394" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.16</text>
+<rect x="426" y="376" width="61" height="61" rx="6" fill="#e7794a"/>
+<text x="458" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="490" y="376" width="61" height="61" rx="6" fill="#483a3c"/>
+<text x="522" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.18</text>
+<rect x="554" y="376" width="61" height="61" rx="6" fill="#3e353c"/>
+<text x="586" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<rect x="618" y="376" width="61" height="61" rx="6" fill="#38333b"/>
+<text x="650" y="413" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.10</text>
+<text x="158" y="477" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">BMI</text>
+<rect x="170" y="440" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="202" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.02</text>
+<rect x="234" y="440" width="61" height="61" rx="6" fill="#523e3d"/>
+<text x="266" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.23</text>
+<rect x="298" y="440" width="61" height="61" rx="6" fill="#5c413e"/>
+<text x="330" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.28</text>
+<rect x="362" y="440" width="61" height="61" rx="6" fill="#8f5642"/>
+<text x="394" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.54</text>
+<rect x="426" y="440" width="61" height="61" rx="6" fill="#483a3c"/>
+<text x="458" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.18</text>
+<rect x="490" y="440" width="61" height="61" rx="6" fill="#e87a4a"/>
+<text x="522" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="554" y="440" width="61" height="61" rx="6" fill="#43373c"/>
+<text x="586" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.15</text>
+<rect x="618" y="440" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="650" y="477" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<text x="158" y="541" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Pedigree</text>
+<rect x="170" y="504" width="61" height="61" rx="6" fill="#262e40"/>
+<text x="202" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">-0.03</text>
+<rect x="234" y="504" width="61" height="61" rx="6" fill="#40363c"/>
+<text x="266" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.14</text>
+<rect x="298" y="504" width="61" height="61" rx="6" fill="#262c3a"/>
+<text x="330" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">-0.00</text>
+<rect x="362" y="504" width="61" height="61" rx="6" fill="#39333b"/>
+<text x="394" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.10</text>
+<rect x="426" y="504" width="61" height="61" rx="6" fill="#3e353c"/>
+<text x="458" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<rect x="490" y="504" width="61" height="61" rx="6" fill="#43373c"/>
+<text x="522" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.15</text>
+<rect x="554" y="504" width="61" height="61" rx="6" fill="#e87a4a"/>
+<text x="586" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<rect x="618" y="504" width="61" height="61" rx="6" fill="#2c2e3a"/>
+<text x="650" y="541" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<text x="158" y="605" text-anchor="end" fill="#cbd5e1" font-family="Segoe UI,Arial" font-size="13" font-weight="bold">Age</text>
+<rect x="170" y="568" width="61" height="61" rx="6" fill="#8f5642"/>
+<text x="202" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.54</text>
+<rect x="234" y="568" width="61" height="61" rx="6" fill="#59403e"/>
+<text x="266" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.27</text>
+<rect x="298" y="568" width="61" height="61" rx="6" fill="#65453f"/>
+<text x="330" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.32</text>
+<rect x="362" y="568" width="61" height="61" rx="6" fill="#3e353c"/>
+<text x="394" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.13</text>
+<rect x="426" y="568" width="61" height="61" rx="6" fill="#38333b"/>
+<text x="458" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.10</text>
+<rect x="490" y="568" width="61" height="61" rx="6" fill="#2a2d3a"/>
+<text x="522" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<rect x="554" y="568" width="61" height="61" rx="6" fill="#2c2e3a"/>
+<text x="586" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">0.03</text>
+<rect x="618" y="568" width="61" height="61" rx="6" fill="#e87a4a"/>
+<text x="650" y="605" text-anchor="middle" fill="#f8fafc" font-family="Consolas,monospace" font-size="13">1.00</text>
+<text x="460" y="520" text-anchor="middle" fill="#64748b" font-family="Segoe UI,Arial" font-size="12">Computed directly from data/processed arrays — glucose/bmi/age/diabetes-cluster relationships drive much of the signal.</text>
+</svg>
