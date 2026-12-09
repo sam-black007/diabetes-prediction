@@ -318,7 +318,7 @@ If this project helps your work, please star the repo and cite:
 ```bibtex
 @software{diabetes_risk_intelligence,
   title = {Diabetes Risk Intelligence},
-  author = {Sam Joseph Thimothy},
+  author = {Sam Joseph Thimothy and Thavina A},
   url = {https://github.com/sam-black007/diabetes-prediction},
   license = {MIT}
 }
