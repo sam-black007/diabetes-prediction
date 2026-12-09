@@ -108,6 +108,14 @@ Validation metrics recorded in `api/python/artifacts/ensemble_meta.json` (PIMA d
 
 ![Risk threshold](docs/assets/risk-threshold.svg)
 
+![Dataset overview](docs/assets/dataset-overview.svg)
+
+*Dataset computed directly from `data/processed/*.npy` — standardized features, class balance 500 negative / 268 positive.*
+
+![Precision vs recall](docs/assets/precision-recall.svg)
+
+*Why the threshold is 0.26: screening trades precision for recall on purpose — see `ensemble_meta.json`.*
+
 - **Calibration:** Platt (logistic) scaling on held-out data.
 - **Uncertainty:** conformal prediction with α = 0.10 (q̂ = 0.696, held-out coverage 0.883).
 - **Threshold policy:** 0.26 — deliberately recall-first for a *screening* tool; a missed
@@ -257,16 +265,47 @@ never commit real API keys, `.env` files, or patient data.
       <img src="https://github.com/sam-black007.png" width="96" height="96" alt="Sam Joseph Thimothy"/><br/>
       <b><a href="https://github.com/sam-black007">Sam Joseph Thimothy</a></b><br/>
       <sub><b>Creator & Lead Maintainer</b></sub><br/>
+      <sub><b>Role:</b> ML Engineer · Full-Stack Developer · DevOps</sub><br/>
       <sub>Designed and built Diabetes Risk Intelligence end-to-end — the calibrated ML ensemble screening engine, Next.js clinical frontend, FastAPI backend, lab-report OCR, connected-device telemetry, and the Vercel + Render + Docker deployment.</sub>
     </td>
     <td align="center" width="50%">
       <img src="https://github.com/Thavina22.png" width="96" height="96" alt="Thavina A"/><br/>
       <b><a href="https://github.com/Thavina22">Thavina A</a></b><br/>
-      <sub><b>Contributor</b></sub><br/>
+      <sub><b>Backend & API Contributor</b></sub><br/>
+      <sub><b>Role:</b> Screening API · ML Services · Frontend Configuration</sub><br/>
       <sub>Hardened the screening API — failure logging and exception handling in the screening route, model-artifact resolution refactor, and frontend API routing configuration.</sub>
     </td>
   </tr>
 </table>
+
+## 📦 What's in the bundle
+
+Everything needed to run, study, deploy, or publish from this repo — one clone:
+
+| Layer | Included |
+|---|---|
+| **Modern web app** (Next.js) | Screening wizard, SHAP explanations, what-if simulator, PDF reports, lab-report OCR import, device telemetry, doctor/admin dashboards, PWA offline sync |
+| **FastAPI service** | Screening engine, ML inference, health score, PDF export, history, devices, webhooks, cron jobs, feature flags |
+| **Trained ML artifacts** | Calibrated 5-model ensemble + scaler + Platt calibrator + `ensemble_meta.json` (metrics, threshold, conformal q) |
+| **Legacy + research** | Original Streamlit app (`app.py`) and the `src/01…04` preprocessing → EDA → training → optimization pipeline |
+| **Paper package** | `paper/PAPER.md` (full draft), `paper/ABSTRACT.md` (submission-ready), `paper/PRESENTATION.md` (14 slides + speaker notes) |
+| **Deployment** | Live split deployment (Vercel + Render), all-in-one Dockerfile, API-only Dockerfile, Postgres/Redis compose infra, Render blueprint |
+| **Docs & visuals** | 8 real screenshots, GUI showcase mockup, model/dataset/threshold charts, full documentation in `docs/documentation.md` |
+
+## 🔮 Future features (planned — not yet shipped)
+
+Honest roadmap; **none of the below is implemented today** unless noted as existing:
+
+- [ ] **Real wearable integrations** — CGM/smartwatch vendor APIs (telemetry UI exists today; vendor sync is planned)
+- [ ] **FHIR / EHR interoperability** — standards-based records export beyond demo-data pathways
+- [ ] **Drift monitoring** — scheduled recalibration checks with alerts when live data drifts from training distribution
+- [ ] **External validation** — evaluate the ensemble on non-PIMA cohorts (different populations, multi-site data)
+- [ ] **Multilingual, plain-language reports** — patient-facing risk explanations beyond English clinical PDFs
+- [ ] **Doctor review queue** — assignment, notes, and teleconsult export workflows in the doctor dashboard
+- [ ] **On-device / private inference mode** — local-model path for insights already documented; extend to screening inference
+- [ ] **Calibration dashboard** — live reliability curves and threshold simulation for clinical governance
+
+Want to build one of these? Open a [Discussion](https://github.com/sam-black007/diabetes-prediction/discussions) or a PR — contributions welcome (see above).
 
 ## 📄 License
 
