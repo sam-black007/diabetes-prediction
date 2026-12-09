@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="470" viewBox="0 0 920 470" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="470" fill="#0b1220"/>
+  <rect x="24" y="24" width="872" height="422" rx="16" fill="#111a2e"/>
+  <text x="48" y="66" fill="#e2e8f0" font-size="24" font-weight="700">Model performance on validation (PIMA)</text>
+  <text x="48" y="92" fill="#94a3b8" font-size="14">Calibrated ensemble vs single gradient boosting · source: api/python/artifacts/ensemble_meta.json</text>
+  <!-- legend -->
+  <rect x="48" y="112" width="16" height="16" rx="4" fill="#64748b"/><text x="72" y="126" fill="#cbd5e1" font-size="14">Gradient boosting</text>
+  <rect x="250" y="112" width="16" height="16" rx="4" fill="#38bdf8"/><text x="274" y="126" fill="#cbd5e1" font-size="14">Ensemble (uncalibrated)</text>
+  <rect x="500" y="112" width="16" height="16" rx="4" fill="#34d399"/><text x="524" y="126" fill="#cbd5e1" font-size="14">Ensemble + Platt calibration</text>
+  <!-- scale x0=340 width=280 for 1.0, rows start y=160 step 34 -->
+  <!-- Gradient boosting -->
+  <text x="48" y="176" fill="#94a3b8" font-size="12">GB F1</text><rect x="340" y="162" width="166" height="16" rx="8" fill="#64748b"/><text x="514" y="175" fill="#cbd5e1" font-size="13">0.592</text>
+  <text x="48" y="210" fill="#94a3b8" font-size="12">GB AUC</text><rect x="340" y="196" width="230" height="16" rx="8" fill="#64748b"/><text x="578" y="209" fill="#cbd5e1" font-size="13">0.823</text>
+  <text x="48" y="244" fill="#94a3b8" font-size="12">GB Recall</text><rect x="340" y="230" width="150" height="16" rx="8" fill="#64748b"/><text x="498" y="243" fill="#cbd5e1" font-size="13">0.537</text>
+  <text x="48" y="278" fill="#94a3b8" font-size="12">GB Precision</text><rect x="340" y="264" width="185" height="16" rx="8" fill="#64748b"/><text x="533" y="277" fill="#cbd5e1" font-size="13">0.659</text>
+  <!-- Ensemble -->
+  <text x="48" y="322" fill="#94a3b8" font-size="12">ENS F1</text><rect x="340" y="308" width="191" height="16" rx="8" fill="#38bdf8"/><text x="539" y="321" fill="#cbd5e1" font-size="13">0.681</text>
+  <text x="48" y="356" fill="#94a3b8" font-size="12">ENS Recall</text><rect x="340" y="342" width="249" height="16" rx="8" fill="#38bdf8"/><text x="597" y="355" fill="#cbd5e1" font-size="13">0.889</text>
+  <!-- Calibrated headline -->
+  <text x="48" y="400" fill="#6ee7b7" font-size="13" font-weight="700">CAL F1 0.727 · AUC 0.825 · Recall 0.889 · Precision 0.615 · Accuracy 0.766</text>
+  <rect x="340" y="386" width="204" height="16" rx="8" fill="#34d399"/><text x="552" y="399" fill="#34d399" font-size="13" font-weight="700">0.727</text>
+  <text x="48" y="434" fill="#64748b" font-size="12">Operating threshold 0.26 · Platt (logistic) calibration · chosen for high recall in screening</text>
+</svg>

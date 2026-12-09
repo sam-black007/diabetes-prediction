@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#22c55e"/><stop offset="0.26" stop-color="#22c55e"/>
+      <stop offset="0.27" stop-color="#f59e0b"/><stop offset="0.7" stop-color="#f59e0b"/>
+      <stop offset="0.71" stop-color="#ef4444"/><stop offset="1" stop-color="#ef4444"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="300" fill="#0b1220"/>
+  <rect x="24" y="24" width="872" height="252" rx="16" fill="#111a2e"/>
+  <text x="48" y="66" fill="#e2e8f0" font-size="24" font-weight="700">Risk score → action threshold</text>
+  <text x="48" y="92" fill="#94a3b8" font-size="14">Calibrated probability from the ensemble · screening aid, not a diagnosis</text>
+  <rect x="80" y="140" width="760" height="34" rx="17" fill="url(#g)"/>
+  <text x="90" y="162" fill="#052e16" font-size="14" font-weight="700">below threshold</text>
+  <text x="560" y="162" fill="#451a03" font-size="14" font-weight="700">at / above threshold → review</text>
+  <!-- threshold marker at 0.26: x = 80 + 0.26*760 = 278 -->
+  <line x1="278" y1="128" x2="278" y2="186" stroke="#e2e8f0" stroke-width="3"/>
+  <text x="278" y="116" fill="#e2e8f0" font-size="14" font-weight="700" text-anchor="middle">0.26 operating threshold</text>
+  <!-- conformal q at 0.696: x = 80 + 0.696*760 = 609 -->
+  <line x1="609" y1="128" x2="609" y2="186" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="609" y="116" fill="#cbd5e1" font-size="13" text-anchor="middle">conformal q̂ = 0.696 (α=0.10)</text>
+  <text x="80" y="206" fill="#94a3b8" font-size="13">0.0</text>
+  <text x="820" y="206" fill="#94a3b8" font-size="13" text-anchor="end">1.0</text>
+  <text x="48" y="244" fill="#64748b" font-size="12">Conformal coverage on held-out test: 0.883 · threshold tuned for recall (0.889) so fewer at-risk cases are missed</text>
+</svg>
